@@ -1,0 +1,2 @@
+ALTER TABLE users
+MODIFY COLUMN mobile_number VARCHAR(255) NOT NULL;
